@@ -10,7 +10,7 @@
 
 6.Fill in your login password.
 
-7. Create API Successfully.
+7.Create API successfully.
 
 8.In order to integrate the exchange,please copy the new access key and secret access key,then fill them in the BB8 input box.
 
