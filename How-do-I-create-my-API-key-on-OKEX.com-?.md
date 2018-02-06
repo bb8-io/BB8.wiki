@@ -20,6 +20,8 @@ First, please register for an account on OKEX.com.
 
 ![](https://upload-images.jianshu.io/upload_images/5337695-55ae8e816a6e7dec.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/554)
 
+https://upload-images.jianshu.io/upload_images/5337695-fcdc3b837bc684b0.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/427
+
 6.View your new key.
 
 ![](https://upload-images.jianshu.io/upload_images/5337695-10de97b3998e92f4.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/554)
