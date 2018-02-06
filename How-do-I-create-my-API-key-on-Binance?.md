@@ -14,7 +14,7 @@
 
 ![](https://upload-images.jianshu.io/upload_images/5337695-e3889b440a677128.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/332)
 
-5. Create new API key and secret successfully.
+5.Create new APE Key and Secret Key successfully.
 
 ![](https://upload-images.jianshu.io/upload_images/5337695-de84a9453b7c6574.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/392)
 
